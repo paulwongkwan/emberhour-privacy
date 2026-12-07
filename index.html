@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EmberHour — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0d0f14;
+      --surface: #161a23;
+      --border: #252b3b;
+      --text: #eef1f7;
+      --muted: #a6b0c3;
+      --accent: #ff6b35;
+      --mint: #3fd19e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 32px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      color: #fff;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+    h3 {
+      margin-top: 18px;
+      font-size: 1.02rem;
+      color: var(--mint);
+    }
+    p, li { color: #d7deeb; }
+    code {
+      background: #0d0f14;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+      color: #ffb347;
+    }
+    a { color: var(--mint); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for EmberHour</h1>
+    <div class="meta">
+      <strong>Effective Date:</strong> December 8, 2026 &nbsp;|&nbsp;
+      <strong>Package:</strong> <code>com.mememe.emberhour</code> &nbsp;|&nbsp;
+      <strong>Developer:</strong> Mememe
+    </div>
+
+    <p>EmberHour ("the App") is a client-side Android application for landscape and street photographers. Your privacy is important to us. This Privacy Policy explains what data the App accesses, how it is used, and your choices.</p>
+
+    <h2>1. No User Accounts or Developer Servers</h2>
+    <p>EmberHour operates without user accounts, sign-in, advertising SDKs, analytics trackers, or developer-operated backend servers. We do not collect, store, sell, or share your personal information.</p>
+
+    <h2>2. Information Accessed by the App</h2>
+
+    <h3>a. Device Location (Approximate &amp; Precise)</h3>
+    <ul>
+      <li><strong>Permissions:</strong> <code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_FINE_LOCATION</code></li>
+      <li><strong>Purpose:</strong> Used strictly for core app functionality:
+        <ul>
+          <li>Calculating local sunrise, sunset, golden hour, blue hour, and solar azimuth angles on your device.</li>
+          <li>Querying weather, cloud layers, air quality, and terrain elevation for your current coordinates.</li>
+          <li>Reverse-geocoding your coordinates via Android's built-in Geocoder to display a readable place name.</li>
+          <li>Evaluating scheduled local T-90 minute golden hour alerts via Android WorkManager.</li>
+        </ul>
+      </li>
+      <li><strong>Storage &amp; Retention:</strong> Your latest coordinates and offline forecast cache are stored locally on your device in an app-private Room database (<code>emberhour.db</code>). You can delete cached forecasts at any time from <strong>Settings &rarr; Clear Offline Cache</strong>, revoke location permission in Android system settings, or uninstall the App to remove all local data.</li>
+    </ul>
+
+    <h3>b. Device Orientation / Compass Sensors</h3>
+    <ul>
+      <li><strong>Purpose:</strong> Used in-memory on the Horizon Map screen to display your live facing direction and camera field-of-view cone relative to the sun's azimuth.</li>
+      <li><strong>Storage:</strong> Sensor readings are never saved to disk or transmitted off your device.</li>
+    </ul>
+
+    <h3>c. Notifications</h3>
+    <ul>
+      <li><strong>Permission:</strong> <code>POST_NOTIFICATIONS</code> (Android 13+)</li>
+      <li><strong>Purpose:</strong> Used solely to deliver local notifications 90 minutes before sunrise or sunset when your local Ember Score meets or exceeds your chosen threshold.</li>
+    </ul>
+
+    <h2>3. Third-Party Public Services</h2>
+    <p>To provide live forecasts, terrain profiles, and map tiles, the App connects directly from your device to the following public services:</p>
+    <ul>
+      <li><strong>Open-Meteo</strong> (<a href="https://open-meteo.com" rel="noopener">https://open-meteo.com</a>): Receives latitude and longitude coordinates to return hourly cloud cover, visibility, humidity, temperature, air quality/aerosol data, and Digital Elevation Model (DEM) terrain elevations.</li>
+      <li><strong>OpenFreeMap / OpenStreetMap</strong> (<a href="https://openfreemap.org" rel="noopener">https://openfreemap.org</a>): Receives standard map tile requests to render the interactive Horizon Map.</li>
+    </ul>
+    <p>Each third-party service handles network requests (such as your IP address and requested coordinates/map tiles) under its own privacy policy.</p>
+
+    <h2>4. Children's Privacy</h2>
+    <p>EmberHour is a general-audience photography utility and does not knowingly collect personal information from children.</p>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Updates will be posted on this page with a revised effective date.</p>
+
+    <h2>6. Contact</h2>
+    <p>If you have questions about this Privacy Policy, please open an issue at <a href="https://github.com/paulwongkwan/emberhour-privacy/issues" rel="noopener">github.com/paulwongkwan/emberhour-privacy/issues</a>.</p>
+  </main>
+</body>
+</html>
